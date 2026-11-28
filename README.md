@@ -5,7 +5,8 @@
 ## Избранные проекты
 
 - [MABD](https://github.com/AdrianDem/MABD) — настольный инструмент для работы с Excel-данными на Python и Tkinter.
-- [Персональный сайт](https://github.com/AdrianDem/adrianlink.me) — сайт-визитка на HTML, CSS и JavaScript.
+- [Персональный сайт](https://github.com/AdrianDem/adrianlink.me) — сайт-визитка на HTML, CSS и JavaScript, со скриптами на Python для подготовки фотогалерей.
+- [ScriptWebImg](https://github.com/AdrianDem/ScriptWebImg) — скрипты на Python для пакетной конвертации изображений в WebP и их нумерации.
 - [Автоматизация веб-тестов](https://github.com/AdrianDem/qapytest_web_lkk) — проверки пользовательских сценариев на Python, pytest и Playwright.
 
 ## В разработке

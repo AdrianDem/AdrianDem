@@ -17,4 +17,5 @@
 ## Навыки
 
 - **Разработка:** Python, C#, C++, HTML, CSS, JavaScript, Git.
+- **Unity и VR:** работа с движком Unity и VR-гарнитурой.
 - **Тестирование и данные:** pytest, Playwright, REST API, Postman, SQL.
